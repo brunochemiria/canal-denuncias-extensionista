@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Montserrat", sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f4ff, #dbe4ff);
+    color: #000;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+body.dark {
+    background: linear-gradient(135deg, #0f0f0f, #1f1f1f);
+    color: #f6f6f6;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    background-color: #ffffff;
+    max-width: 900px;
+    width: 100%;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.card h1 {
+    font-family: 'Krona One', sans-serif;
+    color: #1e2d64;
+    margin-bottom: 20px;
+}
+
+body.dark .card {
+    background-color: #1e1e1e;
+}
+
+body.dark .card h1 {
+    color: #ffffff;
+}
+
+.subtitle {
+    margin-bottom: 24px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+section {
+    margin-bottom: 24px;
+}
+
+section h2 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+}
+
+/* Título */
+.card h1 {
+    font-family: 'Krona One', sans-serif;
+    color: #1e2d64;
+    margin-bottom: 20px;
+}
+
+body.dark .card h1 {
+    color: #ffffff;
+}
+
+/* Badge */
+.badge {
+    background-color: #1e2d64;
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 14px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Info Boxes */
+.info_box {
+    background-color: #f4f6f8;
+    border-left: 5px solid #1e2d64;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    text-align: left;
+    border-radius: 8px;
+}
+
+body.dark .info_box {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.info_box p {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #1e2d64;
+    color: #ffffff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #1a5bb8;
+}
+
+/* Theme Button */
+.theme_btn {
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    background-color: rgba(30, 45, 100, 0.1);
+    color: #1e2d64;
+    border: 2px solid #1e2d64;
+    transition: all 0.3s ease;
+}
+
+.theme_btn:hover {
+    background-color: #f6f6f6;
+    color: #1e1e1e;
+}
+
+body.dark .theme_btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+body.dark .theme_btn:hover {
+    background-color: #ffffff;
+    color: #1e1e1e;
+}
+
+/* Footer */
+footer {
+    margin-top: 24px;
+}
+
+.footer_text {
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 16px;
+}
+
+body.dark .footer_text {
+    color: #ccc;
+}
+
+/* Formulário de Contato */
+.form_container iframe {
+    width: 100%;
+    height: 1200px;
+    border: none;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 24px;
+    }
+
+    .form_container iframe {
+        height: 1500px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
